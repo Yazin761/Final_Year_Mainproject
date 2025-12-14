@@ -1,0 +1,8 @@
+digraph "Simple System" {
+	graph [fontcolor="#2D3436" fontname="Sans-Serif" fontsize=15 label="Simple System" nodesep=0.60 pad=2.0 rankdir=LR ranksep=0.75 splines=ortho]
+	node [fixedsize=true fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13 height=1.4 imagescale=true labelloc=b shape=box style=rounded width=1.4]
+	edge [color="#7B8894"]
+	"3fdf8cfefc184f5ab2e804294934ac86" [label=Camera height=1.9 image="./camera_icon.png" shape=none]
+	"493d33da334f49279e9642db692ab196" [label="PC/Laptop" height=1.9 image="./laptop_icon.png" shape=none]
+	"3fdf8cfefc184f5ab2e804294934ac86" -> "493d33da334f49279e9642db692ab196" [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+}
